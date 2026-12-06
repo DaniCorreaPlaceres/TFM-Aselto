@@ -29,4 +29,4 @@ Organizar y completar el README de la raíz para que documente de forma clara lo
 
 ## Contexto de trabajo
 
-La tarea queda en `feature/readme-tfm-presentation`, creada desde `develop`, para no mezclarla con `feature/unit-test-documentation` ni commitearla en `develop`. Este commit incluye el README y esta ficha. `config/reference.php` y `Aselto-Presentacion-TFM.pdf` siguen sin commit en el directorio de trabajo principal; no forman parte de esta tarea.
+La tarea queda en `feature/readme-tfm-presentation`, creada desde `develop`, para no mezclarla con `feature/unit-test-documentation` ni commitearla en `develop`. La rama incluye el README, esta ficha y `Aselto-Presentacion-TFM.pdf`. `config/reference.php` sigue sin commit y no forma parte de esta tarea.
